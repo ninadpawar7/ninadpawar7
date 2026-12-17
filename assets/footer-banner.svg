@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title">
+  <title id="title">Thanks for visiting — forged on the shop floor, refined with AI</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="waveFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.85" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.3"/>
+    </linearGradient>
+    <mask id="waveMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="120"><rect width="1200" height="120" fill="url(#waveFade)"/></mask>
+    <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="120" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="120" fill="#0B0F14"/>
+    <rect width="1200" height="120" fill="url(#dots)"/>
+    <path d="M-400 100 Q-300 92 -200 100 T0 100 T200 100 T400 100 T600 100 T800 100 T1000 100 T1200 100 T1400 100 T1600 100 L1600 120 L-400 120 Z" fill="url(#waveFill)"><animateTransform attributeName="transform" type="translate" from="0 0" to="-400 0" dur="16s" repeatCount="indefinite"/></path>
+    <!-- Futuristic waves -->
+    <g fill="none" stroke-linecap="round" mask="url(#waveMask)">
+      <path d="M-360 96 Q-270 86 -180 96 T0 96 T180 96 T360 96 T540 96 T720 96 T900 96 T1080 96 T1260 96 T1440 96 T1620 96" stroke="#FB923C" stroke-width="1.2" stroke-opacity="0.6"><animateTransform attributeName="transform" type="translate" from="0 0" to="-360 0" dur="12s" repeatCount="indefinite"/></path>
+      <path d="M-260 104 Q-195 97 -130 104 T0 104 T130 104 T260 104 T390 104 T520 104 T650 104 T780 104 T910 104 T1040 104 T1170 104 T1300 104 T1430 104 T1560 104" stroke="#67E8F9" stroke-width="0.9" stroke-opacity="0.45"><animateTransform attributeName="transform" type="translate" from="-260 0" to="0 0" dur="9s" repeatCount="indefinite"/></path>
+    </g>
+    <g transform="translate(1120 120)">
+      <g>
+        <circle r="74" fill="none" stroke="#FB923C" stroke-opacity="0.18" stroke-width="8" stroke-dasharray="8 8.15"/>
+        <circle r="68" fill="none" stroke="#FB923C" stroke-opacity="0.35" stroke-width="1"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <text x="600" y="50" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#E2E8F0">Thanks for visiting</text>
+    <text x="600" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="3" fill="#64748B">FORGED ON THE SHOP FLOOR · REFINED WITH AI</text>
+    <rect x="572" y="86" width="56" height="2" rx="1" fill="url(#accent)" opacity="0.8"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="119" rx="16" fill="none" stroke="#1E293B"/>
+</svg>
